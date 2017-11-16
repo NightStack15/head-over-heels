@@ -9,44 +9,44 @@ Prefab:
     m_Modifications: []
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 0}
-  m_RootGameObject: {fileID: 1041982579625338}
+  m_RootGameObject: {fileID: 1934676229485384}
   m_IsPrefabParent: 1
---- !u!1 &1041982579625338
+--- !u!1 &1934676229485384
 GameObject:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
   serializedVersion: 5
   m_Component:
-  - component: {fileID: 4349603305735828}
-  - component: {fileID: 61909197059156102}
-  - component: {fileID: 212048664221181448}
+  - component: {fileID: 4507853971132772}
+  - component: {fileID: 212891618520239568}
+  - component: {fileID: 68269906571505716}
   m_Layer: 0
-  m_Name: Ground
-  m_TagString: Untagged
+  m_Name: sol_spikes
+  m_TagString: SolObstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &4349603305735828
+--- !u!4 &4507853971132772
 Transform:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1041982579625338}
+  m_GameObject: {fileID: 1934676229485384}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.02, y: -4.47, z: -0.033995852}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -67.97, y: -30.91, z: 0}
+  m_LocalScale: {x: 0.18290474, y: 0.18290465, z: 0.18290465}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &61909197059156102
-BoxCollider2D:
+--- !u!68 &68269906571505716
+EdgeCollider2D:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1041982579625338}
+  m_GameObject: {fileID: 1934676229485384}
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
@@ -54,24 +54,19 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0.049999997, y: 0.049999997, z: 0.049999997, w: 0.049999997}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.16, y: 0.16}
-    newSize: {x: 17, y: 2}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 2
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  serializedVersion: 2
-  m_Size: {x: 16, y: 2}
   m_EdgeRadius: 0
---- !u!212 &212048664221181448
+  m_Points:
+  - {x: -11.333342, y: 0}
+  - {x: -9.137476, y: 8.049371}
+  - {x: 0.05430954, y: 9.365324}
+  - {x: 2.577409, y: 12.305861}
+  - {x: 10.776439, y: 11.9964075}
+--- !u!212 &212891618520239568
 SpriteRenderer:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1041982579625338}
+  m_GameObject: {fileID: 1934676229485384}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -100,12 +95,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: 4acc52d43add94e9bb0905b4db06163a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 2
-  m_Size: {x: 17, y: 2}
+  m_DrawMode: 0
+  m_Size: {x: 23.9, y: 23.35}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
