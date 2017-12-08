@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: 9ab87629e32c54d4586e8f782c8cb5f0
-timeCreated: 1510715159
+guid: 0c96c1fc567c54e25807050b9db6fe4f
+timeCreated: 1512703207
 licenseType: Free
 VideoClipImporter:
   externalObjects: {}
@@ -13,11 +13,11 @@ VideoClipImporter:
   frameRange: 0
   startFrame: -1
   endFrame: -1
-  frameCount: 355
+  frameCount: 634
   frameRate: 30
   colorSpace: 0
   deinterlace: 0
-  sourceFileSize: 4668942
+  sourceFileSize: 16612786
   encodeAlpha: 0
   sourceHasAlpha: 0
   flipVertical: 0
@@ -29,7 +29,7 @@ VideoClipImporter:
   sourceAudioSampleRate: 80bb0000
   targetSettings: {}
   output:
-    format: 1
+    format: 0
     settings:
       enableTranscoding: 0
       codec: 0
@@ -42,11 +42,11 @@ VideoClipImporter:
     encodedWidth: 1050
     encodedHeight: 1400
     encodedStartFrame: 0
-    encodedEndFrame: 355
+    encodedEndFrame: 634
     streamedResource:
       source: 
       offset: 0
-      size: 4668942
+      size: 16612786
   userData: 
   assetBundleName: 
   assetBundleVariant: 
